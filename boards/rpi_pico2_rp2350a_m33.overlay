@@ -3,6 +3,7 @@
         compatible = "zephyr,cdc-acm-uart";
         tx-fifo-size = <16384>;
         rx-fifo-size = <4096>;
+        hw-flow-control;
     };
 };
 
